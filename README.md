@@ -23,3 +23,6 @@ Our goal is to make cybersecurity knowledge more accessible by providing technic
 BlackHatFrench.org – Explore Cybersecurity. Learn Ethical Hacking. Understand Digital Threats.
 
 All content is intended for educational purposes, authorized security testing, and responsible cybersecurity research.
+
+Web site : blackhatfrench.org 
+Telegram : https://t.me/blackhatfrenchOfficiel
