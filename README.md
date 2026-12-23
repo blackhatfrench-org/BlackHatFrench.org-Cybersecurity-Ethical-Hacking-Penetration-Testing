@@ -25,4 +25,6 @@ BlackHatFrench.org – Explore Cybersecurity. Learn Ethical Hacking. Understand 
 All content is intended for educational purposes, authorized security testing, and responsible cybersecurity research.
 
 Web site : blackhatfrench.org 
+
+
 Telegram : https://t.me/blackhatfrenchOfficiel
